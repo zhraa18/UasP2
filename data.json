@@ -1,0 +1,74 @@
+{
+  "khs": {
+    "2024": {
+      "semester1": {
+        "semester": "Semester 1 - 2024/2025",
+        "ip": 3.85,
+        "matakuliah": {
+          "mk1": {
+            "kode": "IF101",
+            "nama": "Pemrograman Dasar",
+            "sks": 3,
+            "nilai": "A",
+            "bobot": 4.0
+          },
+          "mk2": {
+            "kode": "IF102",
+            "nama": "Matematika Diskrit",
+            "sks": 3,
+            "nilai": "A-",
+            "bobot": 3.7
+          },
+          "mk3": {
+            "kode": "IF103",
+            "nama": "Basis Data",
+            "sks": 3,
+            "nilai": "B+",
+            "bobot": 3.3
+          },
+          "mk4": {
+            "kode": "IF104",
+            "nama": "Sistem Operasi",
+            "sks": 3,
+            "nilai": "A",
+            "bobot": 4.0
+          }
+        }
+      },
+      "semester2": {
+        "semester": "Semester 2 - 2024/2025",
+        "ip": 3.75,
+        "matakuliah": {
+          "mk1": {
+            "kode": "IF201",
+            "nama": "Pemrograman Web",
+            "sks": 3,
+            "nilai": "A",
+            "bobot": 4.0
+          },
+          "mk2": {
+            "kode": "IF202",
+            "nama": "Struktur Data",
+            "sks": 3,
+            "nilai": "B+",
+            "bobot": 3.3
+          },
+          "mk3": {
+            "kode": "IF203",
+            "nama": "Jaringan Komputer",
+            "sks": 3,
+            "nilai": "A-",
+            "bobot": 3.7
+          },
+          "mk4": {
+            "kode": "IF204",
+            "nama": "Pemrograman Mobile",
+            "sks": 4,
+            "nilai": "A",
+            "bobot": 4.0
+          }
+        }
+      }
+    }
+  }
+}

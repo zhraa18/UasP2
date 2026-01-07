@@ -8,9 +8,17 @@
     "scheme": "uasp2",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+
+    "extra": {
+      "eas": {
+        "projectId": "56b26945-3e77-48ca-a39b-8a937d737f56"
+      }
+    },
+
     "ios": {
       "supportsTablet": true
     },
+
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -19,13 +27,23 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.UasP2"
     },
+
     "web": {
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
+
     "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/icon.png",
+          "color": "#ffffff"
+        }
+      ],
       "expo-router",
       [
         "expo-splash-screen",
@@ -40,8 +58,14 @@
         }
       ]
     ],
+
+    "notification": {
+      "icon": "./assets/images/icon.png",
+      "color": "#2563EB"
+    },
+
     "experiments": {
-      "typedRoutes": true,
+      "typedRoutes": false,
       "reactCompiler": true
     }
   }
